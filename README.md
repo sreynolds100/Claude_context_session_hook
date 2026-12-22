@@ -93,12 +93,12 @@ A budget above the auto-compact point is cut down to it (`context-watch.mjs:L264
 
 The messages work better if Claude knows the habit behind them. You can add something like this to your `~/.claude/CLAUDE.md`:
 
-## Easy Install
-
-It’s pretty simple to use, just open SETUP-PROMPT.md, fill in the folder path, and paste it into Claude Code.
-
 ```
 Context: decide at the start of each step, never in the middle of one. Before a step that reads a lot, estimate it against
 the room the context-watch messages report. If it will not fit, do not start it: write the restart prompt (done, next,
 files to read) and tell me to hand off. Write decisions to disk as they are made. Never change my auto-compact setting.
 ```
+
+## Easy Install
+
+It’s pretty simple to use, just open SETUP-PROMPT.md, fill in the folder path, and paste it into Claude Code.
