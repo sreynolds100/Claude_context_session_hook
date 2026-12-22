@@ -1,0 +1,5 @@
+{
+  "default": 400000,
+  "sessions": {},
+  "autoRaiseCeiling": 900000
+}
